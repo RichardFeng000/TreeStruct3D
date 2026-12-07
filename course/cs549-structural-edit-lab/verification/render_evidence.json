@@ -1,0 +1,48 @@
+{
+  "machine": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+  "source": "/Users/fengruiding/Downloads/3d_code/treestruct3d_results/gpt5.5/ArmChair_seed0/ArmChair_seed0.py",
+  "runs": [
+    {
+      "scale": 1,
+      "parameter": "boxy_base_frame.scale",
+      "http_response_seconds": 0.8261339580640197,
+      "glb_sha256": "0f1a1e7f9110a33e50e83fd3c44419a3279b8fe51136a27381b549b5dc73fe0c",
+      "result": {
+        "url": "/generated/ArmChair_seed0-bd7f68950c094499ceb1.glb",
+        "cached": false,
+        "seconds": 0.82,
+        "bytes": 285076,
+        "execution": "full_source_from_empty_scene",
+        "execution_id": "19830-1792172618494332900"
+      }
+    },
+    {
+      "scale": 0.8,
+      "parameter": "boxy_base_frame.scale",
+      "http_response_seconds": 0.6987177920527756,
+      "glb_sha256": "3ab7dc0071e6d1b3ee0eb7666e86dbfacbe48735f4320fd2d5305629d5d2ae52",
+      "result": {
+        "url": "/generated/ArmChair_seed0-5228fd5ab8af25495df3.glb",
+        "cached": false,
+        "seconds": 0.69,
+        "bytes": 285476,
+        "execution": "full_source_from_empty_scene",
+        "execution_id": "19873-1792172619205275677"
+      }
+    },
+    {
+      "scale": 1.2,
+      "parameter": "boxy_base_frame.scale",
+      "http_response_seconds": 0.7581107090227306,
+      "glb_sha256": "951d4de4c9a0b3be07f83b8a0c091c855b570ac40720bf4f44e22d0014c22f74",
+      "result": {
+        "url": "/generated/ArmChair_seed0-a2ca7e095476e12a5071.glb",
+        "cached": false,
+        "seconds": 0.75,
+        "bytes": 285188,
+        "execution": "full_source_from_empty_scene",
+        "execution_id": "19875-1792172619955571460"
+      }
+    }
+  ]
+}

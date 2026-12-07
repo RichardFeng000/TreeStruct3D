@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "input": "-100",
+      "expected": 0.8,
+      "actual": 0.8
+    },
+    {
+      "input": "100",
+      "expected": 1.2,
+      "actual": 1.2
+    },
+    {
+      "input": "nan",
+      "expected": 1,
+      "actual": 1.0
+    },
+    {
+      "input": "inf",
+      "expected": 1,
+      "actual": 1.0
+    },
+    {
+      "input": "abc",
+      "expected": 1,
+      "actual": 1.0
+    }
+  ],
+  "result": "pass"
+}

@@ -1,0 +1,8 @@
+{
+  "clean_extraction": true,
+  "port": 8771,
+  "launch": "python3 start.py --port 8771",
+  "acceptance_script": "python3 verify_alpha.py --port 8771",
+  "result": "all five acceptance cases passed",
+  "no_preexisting_cache": true
+}

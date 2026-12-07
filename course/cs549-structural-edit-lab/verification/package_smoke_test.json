@@ -1,0 +1,29 @@
+{
+  "glb_bytes": 285076,
+  "render": {
+    "url": "/generated/ArmChair_seed0-da4279b64b1029e4e3c0.glb",
+    "cached": false,
+    "seconds": 1.14,
+    "bytes": 285076,
+    "execution": "full_source_from_empty_scene",
+    "execution_id": "25783-1792172885794562846"
+  },
+  "runtime_graph_summary": {
+    "nodes": 5,
+    "edges": 7,
+    "relations": {
+      "DIRECTED": 4,
+      "UNDIRECTED_CONTACT": 3
+    },
+    "directed_edges": 4,
+    "runtime_directed_edges": 4,
+    "shared_anchor_edges": 4,
+    "estimated_anchor_edges": 3,
+    "geometric_anchor_candidates": 5,
+    "unverified_anchor_candidates": 1,
+    "misaligned_anchor_edges": 2,
+    "parameter_invariance_parts": 5,
+    "parameter_invariance_passed_parts": 5
+  },
+  "scope": "Independent package startup, default render and runtime graph"
+}

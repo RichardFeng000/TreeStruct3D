@@ -1,0 +1,56 @@
+--- Assignment3-original.py
++++ Alpha2-adapted.py
+@@ -3,7 +3,7 @@
+ from mathutils import Matrix, Vector
+ 
+ PART_PARAMS = {
+-    "boxy_base_frame": {"scale": 1.0},
++    "boxy_base_frame": {"scale": 1.0, "width": 1.0, "fault": False},
+     "raised_armrest_pair": {"scale": 1.0},
+     "seat_cushion": {"scale": 1.0},
+     "reclined_backrest": {"scale": 1.0},
+@@ -107,7 +107,7 @@
+ 
+ def build_boxy_base_frame():
+     s = pscale("boxy_base_frame")
+-    W = 4.40 * s
++    W = 4.40 * s * float(PART_PARAMS["boxy_base_frame"].get("width", 1.0))
+     D = 3.50 * s
+     lower_h = 0.66 * s
+     side_w = 0.70 * s
+@@ -177,7 +177,7 @@
+     bs = refs["base_scale"]
+     s = pscale("seat_cushion")
+     c = Vector(base_anchors["seat_deck"])
+-    width = 2.56 * bs * (0.88 + 0.12 * s)
++    width = 2.56 * bs * float(PART_PARAMS["boxy_base_frame"].get("width", 1.0)) * (0.88 + 0.12 * s)
+     depth = 2.54 * bs * (0.90 + 0.10 * s)
+     height = 0.40 * bs * (0.82 + 0.18 * s)
+     verts, faces = [], []
+@@ -194,7 +194,7 @@
+     angle = math.radians(12.0)
+     height_axis = Vector((0.0, math.sin(angle), math.cos(angle)))
+     thickness_axis = Vector((0.0, math.cos(angle), -math.sin(angle)))
+-    width = 3.78 * bs * (0.88 + 0.12 * s)
++    width = 3.78 * bs * float(PART_PARAMS["boxy_base_frame"].get("width", 1.0)) * (0.88 + 0.12 * s)
+     thickness = 0.48 * bs * (0.82 + 0.18 * s)
+     height = 2.05 * bs * (0.82 + 0.18 * s)
+     verts, faces = [], []
+@@ -222,7 +222,7 @@
+     s = pscale("front_ottoman")
+     a = Vector(base_anchors["front_face"])
+     height = a.z * 2.0
+-    width = 3.18 * bs * (0.84 + 0.16 * s)
++    width = 3.18 * bs * float(PART_PARAMS["boxy_base_frame"].get("width", 1.0)) * (0.84 + 0.16 * s)
+     length = 1.74 * bs * (0.78 + 0.22 * s)
+     verts, faces = [], []
+     main = append_box(verts, faces, -width * 0.5, width * 0.5, a.y - length, a.y, 0.0, height)
+@@ -258,3 +258,8 @@
+ attach_child_to_parent_at_shared_anchor(base_obj, ottoman_obj, base_anchors["front_face"], ottoman_anchors["rear_face"])
+ 
+ bpy.context.view_layer.update()
++
++# Course Alpha adaptation: controlled negative example, after normal placement.
++if PART_PARAMS["boxy_base_frame"].get("fault", False):
++    seat_obj.matrix_world = Matrix.Translation(Vector((0, 0, 0.65))) @ seat_obj.matrix_world
++    bpy.context.view_layer.update()

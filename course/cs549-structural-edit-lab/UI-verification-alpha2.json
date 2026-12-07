@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-08",
+  "browser": "Codex in-app WebGL browser",
+  "platform": "macOS ARM64",
+  "timing_text": "Three repeated wide rebuilds: median 0.62 s, worst 0.62 s. Across the nine-preview walkthrough: median 0.62 s, worst 0.69 s.",
+  "observed": [
+    "default 4.40 units / 5 of 5 pairs",
+    "narrow 3.52 units / 5 of 5 pairs",
+    "wide 5.28 units / 5 of 5 pairs",
+    "default outline toggle and semantic tree selection",
+    "seat lift: 4 of 5 pairs; only seat fails; gap 0.65",
+    "recovery 5 of 5 and Finish enabled",
+    "three warm-session rebuilds",
+    "changing slider to 1.05 cleared pair results and disabled Finish and GLB export",
+    "rebuild restored acceptance",
+    "End screen: nine previews; final 5 of 5",
+    "Evidence JSON download action invoked",
+    "New inspection returns to Start; reload initializes a new session"
+  ],
+  "limitations": [
+    "Download persistence not independently verified",
+    "No GPU timer queries or repeated FPS benchmark",
+    "Observed live HUD about 120 rAF FPS; not claimed sustained minimum",
+    "No Windows/Linux execution"
+  ],
+  "screenshots": [
+    "ui-start.png",
+    "ui-default.png",
+    "ui-wide-compare.png",
+    "ui-fault.png",
+    "ui-complete.png"
+  ]
+}

@@ -1,0 +1,741 @@
+{
+  "machine": "macOS-26.3.1-arm64-arm-64bit-Mach-O",
+  "date": "2026-11-08",
+  "scope": "Fresh Blender executions; no renderer timing included in HTTP measurements",
+  "runs": [
+    {
+      "url": "/generated/ArmChair_seed0-3746ce9309d24d74cac5.glb",
+      "cached": false,
+      "seconds": 0.61,
+      "bytes": 285080,
+      "execution": "full_source_from_empty_scene",
+      "execution_id": "48728-1794117581636877148",
+      "validation": {
+        "method": "world-space anchor alignment + BVH nearest authored mesh surfaces",
+        "scope": "Five authored anchor pairs on four declared edges; pre-bevel surfaces; local contact witness only",
+        "tolerance": 1e-05,
+        "units": "Blender source units before display normalization",
+        "pairs": [
+          {
+            "label": "Armrests / left",
+            "parent": "boxy_base_frame",
+            "child": "raised_armrest_pair",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              -1.7300000190734863,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "child_anchor": [
+              -1.7300000190734863,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "passed": true
+          },
+          {
+            "label": "Armrests / right",
+            "parent": "boxy_base_frame",
+            "child": "raised_armrest_pair",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              1.7300000190734863,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "child_anchor": [
+              1.7300000190734863,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "passed": true
+          },
+          {
+            "label": "Seat cushion",
+            "parent": "boxy_base_frame",
+            "child": "seat_cushion",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              0.0,
+              0.6600000262260437
+            ],
+            "child_anchor": [
+              0.0,
+              0.0,
+              0.6600000262260437
+            ],
+            "passed": true
+          },
+          {
+            "label": "Reclined backrest",
+            "parent": "boxy_base_frame",
+            "child": "reclined_backrest",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              1.3199999332427979,
+              0.8399999737739563
+            ],
+            "child_anchor": [
+              0.0,
+              1.3199999332427979,
+              0.8399999737739563
+            ],
+            "passed": true
+          },
+          {
+            "label": "Front ottoman",
+            "parent": "boxy_base_frame",
+            "child": "front_ottoman",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              -1.75,
+              0.33000001311302185
+            ],
+            "child_anchor": [
+              0.0,
+              -1.75,
+              0.33000001311302185
+            ],
+            "passed": true
+          }
+        ],
+        "passed": 5,
+        "total": 5,
+        "frame_dimensions": [
+          4.400000095367432,
+          3.5,
+          0.8399999737739563
+        ],
+        "params": {
+          "boxy_base_frame": {
+            "scale": 1.0,
+            "width": 1.0,
+            "fault": false
+          },
+          "raised_armrest_pair": {
+            "scale": 1.0
+          },
+          "seat_cushion": {
+            "scale": 1.0
+          },
+          "reclined_backrest": {
+            "scale": 1.0
+          },
+          "front_ottoman": {
+            "scale": 1.0
+          }
+        },
+        "all_passed": true
+      },
+      "params": {
+        "part_param|boxy_base_frame|width": 1.0,
+        "part_param|boxy_base_frame|fault": false
+      },
+      "glb_sha256": "f47288655f2c9877231f6560a5611a08a679d839b9ce20eacec85ddde41b3b4f",
+      "http_seconds": 0.6240456670057029,
+      "case": "default"
+    },
+    {
+      "url": "/generated/ArmChair_seed0-66be7e0e560c6a0b63c7.glb",
+      "cached": false,
+      "seconds": 0.6,
+      "bytes": 285084,
+      "execution": "full_source_from_empty_scene",
+      "execution_id": "48732-1794117582247842791",
+      "validation": {
+        "method": "world-space anchor alignment + BVH nearest authored mesh surfaces",
+        "scope": "Five authored anchor pairs on four declared edges; pre-bevel surfaces; local contact witness only",
+        "tolerance": 1e-05,
+        "units": "Blender source units before display normalization",
+        "pairs": [
+          {
+            "label": "Armrests / left",
+            "parent": "boxy_base_frame",
+            "child": "raised_armrest_pair",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              -1.2899999618530273,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "child_anchor": [
+              -1.2899999618530273,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "passed": true
+          },
+          {
+            "label": "Armrests / right",
+            "parent": "boxy_base_frame",
+            "child": "raised_armrest_pair",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              1.2899999618530273,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "child_anchor": [
+              1.2899999618530273,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "passed": true
+          },
+          {
+            "label": "Seat cushion",
+            "parent": "boxy_base_frame",
+            "child": "seat_cushion",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              0.0,
+              0.6600000262260437
+            ],
+            "child_anchor": [
+              0.0,
+              0.0,
+              0.6600000262260437
+            ],
+            "passed": true
+          },
+          {
+            "label": "Reclined backrest",
+            "parent": "boxy_base_frame",
+            "child": "reclined_backrest",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              1.3199999332427979,
+              0.8399999737739563
+            ],
+            "child_anchor": [
+              0.0,
+              1.3199999332427979,
+              0.8399999737739563
+            ],
+            "passed": true
+          },
+          {
+            "label": "Front ottoman",
+            "parent": "boxy_base_frame",
+            "child": "front_ottoman",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              -1.75,
+              0.33000001311302185
+            ],
+            "child_anchor": [
+              0.0,
+              -1.75,
+              0.33000001311302185
+            ],
+            "passed": true
+          }
+        ],
+        "passed": 5,
+        "total": 5,
+        "frame_dimensions": [
+          3.5199999809265137,
+          3.5,
+          0.8399999737739563
+        ],
+        "params": {
+          "boxy_base_frame": {
+            "scale": 1.0,
+            "width": 0.8,
+            "fault": false
+          },
+          "raised_armrest_pair": {
+            "scale": 1.0
+          },
+          "seat_cushion": {
+            "scale": 1.0
+          },
+          "reclined_backrest": {
+            "scale": 1.0
+          },
+          "front_ottoman": {
+            "scale": 1.0
+          }
+        },
+        "all_passed": true
+      },
+      "params": {
+        "part_param|boxy_base_frame|width": 0.8,
+        "part_param|boxy_base_frame|fault": false
+      },
+      "glb_sha256": "f76821479fff8453a321a3449d75ef5d37bab18fd5969093140859ab48e45b22",
+      "http_seconds": 0.6023792501073331,
+      "case": "narrow"
+    },
+    {
+      "url": "/generated/ArmChair_seed0-cb0ac5b9bb97863aeba1.glb",
+      "cached": false,
+      "seconds": 0.6,
+      "bytes": 285252,
+      "execution": "full_source_from_empty_scene",
+      "execution_id": "48737-1794117582848195705",
+      "validation": {
+        "method": "world-space anchor alignment + BVH nearest authored mesh surfaces",
+        "scope": "Five authored anchor pairs on four declared edges; pre-bevel surfaces; local contact witness only",
+        "tolerance": 1e-05,
+        "units": "Blender source units before display normalization",
+        "pairs": [
+          {
+            "label": "Armrests / left",
+            "parent": "boxy_base_frame",
+            "child": "raised_armrest_pair",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              -2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "child_anchor": [
+              -2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "passed": true
+          },
+          {
+            "label": "Armrests / right",
+            "parent": "boxy_base_frame",
+            "child": "raised_armrest_pair",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "child_anchor": [
+              2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "passed": true
+          },
+          {
+            "label": "Seat cushion",
+            "parent": "boxy_base_frame",
+            "child": "seat_cushion",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              0.0,
+              0.6600000262260437
+            ],
+            "child_anchor": [
+              0.0,
+              0.0,
+              0.6600000262260437
+            ],
+            "passed": true
+          },
+          {
+            "label": "Reclined backrest",
+            "parent": "boxy_base_frame",
+            "child": "reclined_backrest",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              1.3199999332427979,
+              0.8399999737739563
+            ],
+            "child_anchor": [
+              0.0,
+              1.3199999332427979,
+              0.8399999737739563
+            ],
+            "passed": true
+          },
+          {
+            "label": "Front ottoman",
+            "parent": "boxy_base_frame",
+            "child": "front_ottoman",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              -1.75,
+              0.33000001311302185
+            ],
+            "child_anchor": [
+              0.0,
+              -1.75,
+              0.33000001311302185
+            ],
+            "passed": true
+          }
+        ],
+        "passed": 5,
+        "total": 5,
+        "frame_dimensions": [
+          5.28000020980835,
+          3.5,
+          0.8399999737739563
+        ],
+        "params": {
+          "boxy_base_frame": {
+            "scale": 1.0,
+            "width": 1.2,
+            "fault": false
+          },
+          "raised_armrest_pair": {
+            "scale": 1.0
+          },
+          "seat_cushion": {
+            "scale": 1.0
+          },
+          "reclined_backrest": {
+            "scale": 1.0
+          },
+          "front_ottoman": {
+            "scale": 1.0
+          }
+        },
+        "all_passed": true
+      },
+      "params": {
+        "part_param|boxy_base_frame|width": 1.2,
+        "part_param|boxy_base_frame|fault": false
+      },
+      "glb_sha256": "77870fc3c75eaaa018f5b5c8bbac1e7f71fee9b53e0cdbfc28b17588b721a750",
+      "http_seconds": 0.6005856250412762,
+      "case": "wide"
+    },
+    {
+      "url": "/generated/ArmChair_seed0-00c36704fb3491822de5.glb",
+      "cached": false,
+      "seconds": 0.6,
+      "bytes": 285288,
+      "execution": "full_source_from_empty_scene",
+      "execution_id": "48742-1794117583451865722",
+      "validation": {
+        "method": "world-space anchor alignment + BVH nearest authored mesh surfaces",
+        "scope": "Five authored anchor pairs on four declared edges; pre-bevel surfaces; local contact witness only",
+        "tolerance": 1e-05,
+        "units": "Blender source units before display normalization",
+        "pairs": [
+          {
+            "label": "Armrests / left",
+            "parent": "boxy_base_frame",
+            "child": "raised_armrest_pair",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              -2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "child_anchor": [
+              -2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "passed": true
+          },
+          {
+            "label": "Armrests / right",
+            "parent": "boxy_base_frame",
+            "child": "raised_armrest_pair",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "child_anchor": [
+              2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "passed": true
+          },
+          {
+            "label": "Seat cushion",
+            "parent": "boxy_base_frame",
+            "child": "seat_cushion",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.6499999193044759,
+            "parent_anchor": [
+              0.0,
+              0.0,
+              0.6600000262260437
+            ],
+            "child_anchor": [
+              0.0,
+              0.0,
+              1.309999942779541
+            ],
+            "passed": false
+          },
+          {
+            "label": "Reclined backrest",
+            "parent": "boxy_base_frame",
+            "child": "reclined_backrest",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              1.3199999332427979,
+              0.8399999737739563
+            ],
+            "child_anchor": [
+              0.0,
+              1.3199999332427979,
+              0.8399999737739563
+            ],
+            "passed": true
+          },
+          {
+            "label": "Front ottoman",
+            "parent": "boxy_base_frame",
+            "child": "front_ottoman",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              -1.75,
+              0.33000001311302185
+            ],
+            "child_anchor": [
+              0.0,
+              -1.75,
+              0.33000001311302185
+            ],
+            "passed": true
+          }
+        ],
+        "passed": 4,
+        "total": 5,
+        "frame_dimensions": [
+          5.28000020980835,
+          3.5,
+          0.8399999737739563
+        ],
+        "params": {
+          "boxy_base_frame": {
+            "scale": 1.0,
+            "width": 1.2,
+            "fault": true
+          },
+          "raised_armrest_pair": {
+            "scale": 1.0
+          },
+          "seat_cushion": {
+            "scale": 1.0
+          },
+          "reclined_backrest": {
+            "scale": 1.0
+          },
+          "front_ottoman": {
+            "scale": 1.0
+          }
+        },
+        "all_passed": false
+      },
+      "params": {
+        "part_param|boxy_base_frame|width": 1.2,
+        "part_param|boxy_base_frame|fault": true
+      },
+      "glb_sha256": "b47ff981f941948a8d5bbaff9f2123740655731d52582be5cce000d357820146",
+      "http_seconds": 0.6026088329963386,
+      "case": "fault"
+    },
+    {
+      "url": "/generated/ArmChair_seed0-cb0ac5b9bb97863aeba1.glb",
+      "cached": false,
+      "seconds": 0.6,
+      "bytes": 285252,
+      "execution": "full_source_from_empty_scene",
+      "execution_id": "48778-1794117584058936300",
+      "validation": {
+        "method": "world-space anchor alignment + BVH nearest authored mesh surfaces",
+        "scope": "Five authored anchor pairs on four declared edges; pre-bevel surfaces; local contact witness only",
+        "tolerance": 1e-05,
+        "units": "Blender source units before display normalization",
+        "pairs": [
+          {
+            "label": "Armrests / left",
+            "parent": "boxy_base_frame",
+            "child": "raised_armrest_pair",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              -2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "child_anchor": [
+              -2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "passed": true
+          },
+          {
+            "label": "Armrests / right",
+            "parent": "boxy_base_frame",
+            "child": "raised_armrest_pair",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "child_anchor": [
+              2.1700000762939453,
+              -0.029999971389770508,
+              0.800000011920929
+            ],
+            "passed": true
+          },
+          {
+            "label": "Seat cushion",
+            "parent": "boxy_base_frame",
+            "child": "seat_cushion",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              0.0,
+              0.6600000262260437
+            ],
+            "child_anchor": [
+              0.0,
+              0.0,
+              0.6600000262260437
+            ],
+            "passed": true
+          },
+          {
+            "label": "Reclined backrest",
+            "parent": "boxy_base_frame",
+            "child": "reclined_backrest",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              1.3199999332427979,
+              0.8399999737739563
+            ],
+            "child_anchor": [
+              0.0,
+              1.3199999332427979,
+              0.8399999737739563
+            ],
+            "passed": true
+          },
+          {
+            "label": "Front ottoman",
+            "parent": "boxy_base_frame",
+            "child": "front_ottoman",
+            "parent_surface_distance": 0.0,
+            "child_surface_distance": 0.0,
+            "anchor_gap": 0.0,
+            "parent_anchor": [
+              0.0,
+              -1.75,
+              0.33000001311302185
+            ],
+            "child_anchor": [
+              0.0,
+              -1.75,
+              0.33000001311302185
+            ],
+            "passed": true
+          }
+        ],
+        "passed": 5,
+        "total": 5,
+        "frame_dimensions": [
+          5.28000020980835,
+          3.5,
+          0.8399999737739563
+        ],
+        "params": {
+          "boxy_base_frame": {
+            "scale": 1.0,
+            "width": 1.2,
+            "fault": false
+          },
+          "raised_armrest_pair": {
+            "scale": 1.0
+          },
+          "seat_cushion": {
+            "scale": 1.0
+          },
+          "reclined_backrest": {
+            "scale": 1.0
+          },
+          "front_ottoman": {
+            "scale": 1.0
+          }
+        },
+        "all_passed": true
+      },
+      "params": {
+        "part_param|boxy_base_frame|width": 1.2,
+        "part_param|boxy_base_frame|fault": false
+      },
+      "glb_sha256": "77870fc3c75eaaa018f5b5c8bbac1e7f71fee9b53e0cdbfc28b17588b721a750",
+      "http_seconds": 0.608167708851397,
+      "case": "recovery"
+    }
+  ],
+  "assertions": [
+    "five normal pairs pass",
+    "width changes X only",
+    "three distinct variant GLBs",
+    "fault fails only seat pair",
+    "recovery exactly restores wide GLB",
+    "unique execution IDs",
+    "returned checksum matches downloaded GLB"
+  ]
+}

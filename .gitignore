@@ -21,6 +21,7 @@
 !/.github/**
 !/TreeStruct3D/
 !/visual_validation/
+!/course/
 
 # Local migration recovery data must never be committed.
 /.monorepo-backup/

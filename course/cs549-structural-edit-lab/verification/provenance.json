@@ -1,0 +1,10 @@
+{
+  "date": "2026-10-16",
+  "source_files": {
+    "treestruct3d_results/gpt5.5/ArmChair_seed0/ArmChair_seed0.py": "70c4459a778be58d994db5dd61bbc4a5c9a7819d3099067d0841d4cd0c1854bb",
+    "visual_validation/algorithm/model_playground.py": "1eb7cb63cf14062b2ae873a1c841cc12a7a5de4bad10291c774a46ef2995933b",
+    "visual_validation/algorithm/blender_live_export.py": "f89a664675b22cdeee4f4a9269c5df09426ca351cfedd5d96e2728b22e93012d",
+    "visual_validation/algorithm/runtime/blender_probe.py": "a9f2a440670959d552ecd795cea3f8f01ff0d712a6ce66e81f20ef11e8fb93f5"
+  },
+  "scope": "Existing TreeStruct3D implementation; no course_mvp code or measurements used."
+}

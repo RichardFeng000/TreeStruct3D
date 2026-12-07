@@ -1,0 +1,262 @@
+{
+  "schema_version": "stage7-structure-blueprint/v2",
+  "object_name": "armchair_with_front_ottoman",
+  "assembly_intent": "single_connected_assembly",
+  "coordinate_frame": {
+    "up_axis": "+Z",
+    "front_axis": "-Y",
+    "origin_rule": "origin on the floor plane centered under the main armchair frame footprint; the ottoman extends forward along -Y from the chair front"
+  },
+  "root_part_id": "boxy_base_frame",
+  "parts": [
+    {
+      "id": "boxy_base_frame",
+      "name": "boxy upholstered base frame",
+      "role": "root",
+      "parent_id": null,
+      "quantity": 1,
+      "importance": "primary",
+      "geometry_summary": "low, broad, boxy upholstered chair base defining the main footprint, with a seat support deck and front, side, and rear structural faces; proportions are wider than deep enough for a single seat and thick enough to receive cushions and raised supports",
+      "representation_reason": "serves as the main structural datum for the armchair and provides real attachment surfaces for the seat, armrests, backrest, and front ottoman",
+      "integrated_features": [
+        "boxy upholstered frame character",
+        "top support deck or recessed tray for the seat cushion",
+        "front vertical face used by the ottoman extension",
+        "side top ledges for raised armrests",
+        "rear upper region or socket for the reclined backrest",
+        "soft upholstered edge rounding where appropriate"
+      ]
+    },
+    {
+      "id": "raised_armrest_pair",
+      "name": "paired raised armrests",
+      "role": "structural",
+      "parent_id": "boxy_base_frame",
+      "quantity": 2,
+      "importance": "primary",
+      "geometry_summary": "two long, raised, boxy upholstered side bolsters running front-to-back along the left and right sides of the seat area, taller than the seat cushion and approximately symmetric about the chair centerline",
+      "representation_reason": "the two raised armrests are visually diagnostic, repeated side elements with their own height, width, and placement relative to the seat opening",
+      "integrated_features": [
+        "left and right mirrored armrest volumes",
+        "flat or gently rounded upholstered top surfaces",
+        "inner vertical faces bordering the seat cushion",
+        "outer side faces continuing the boxy frame language",
+        "soft bevels or cushion-like rounding at exposed edges"
+      ]
+    },
+    {
+      "id": "seat_cushion",
+      "name": "cushioned seat",
+      "role": "attached",
+      "parent_id": "boxy_base_frame",
+      "quantity": 1,
+      "importance": "primary",
+      "geometry_summary": "thick rectangular upholstered cushion set into or resting on the base frame between the armrests, with softened edges and a level sitting surface",
+      "representation_reason": "the seat cushion is explicitly described and needs independent thickness, softness, and placement inside the frame",
+      "integrated_features": [
+        "single cushioned sitting pad",
+        "rounded padded top and edges",
+        "underside contact footprint matching the base frame seat deck",
+        "front edge near the chair front and rear edge near the backrest"
+      ]
+    },
+    {
+      "id": "reclined_backrest",
+      "name": "slightly reclined backrest",
+      "role": "structural",
+      "parent_id": "boxy_base_frame",
+      "quantity": 1,
+      "importance": "primary",
+      "geometry_summary": "upright padded rectangular back panel at the rear of the chair, slightly tilted backward so its top leans toward +Y while its lower edge remains anchored near the rear of the seat area",
+      "representation_reason": "the backrest has a distinct reclined orientation and is a major silhouette component requiring separate angle and height control",
+      "integrated_features": [
+        "slightly reclined padded back panel",
+        "broad rectangular upholstered face",
+        "lower contact edge or base strip",
+        "softened cushion-like perimeter",
+        "rearward lean relative to the seat"
+      ]
+    },
+    {
+      "id": "front_ottoman",
+      "name": "matching front footrest ottoman",
+      "role": "attached",
+      "parent_id": "boxy_base_frame",
+      "quantity": 1,
+      "importance": "secondary",
+      "geometry_summary": "separate-looking but connected matching upholstered footrest block extending forward from the chair front, lower than the armrests and sized as a companion ottoman or footrest",
+      "representation_reason": "the description explicitly calls out a separate matching footrest or ottoman extending from the front, requiring independent length, height, and forward placement while remaining part of the connected assembly",
+      "integrated_features": [
+        "matching upholstered block or cushion form",
+        "soft rounded top and vertical sides",
+        "rear contact face aligned to the chair front",
+        "forward extension along the front axis",
+        "seat-adjacent height suitable for a footrest"
+      ]
+    }
+  ],
+  "attachments": [
+    {
+      "id": "base_to_armrest_pair_attachment",
+      "parent_part_id": "boxy_base_frame",
+      "child_part_id": "raised_armrest_pair",
+      "connection_type": "continuous_surface",
+      "parent_anchor": {
+        "region": "left and right top side ledges of the final base frame, immediately outside the seat deck",
+        "position_rule": "for each armrest instance, derive a retained centerline sample or strip midpoint from the corresponding final top side ledge surface of the base frame",
+        "orientation_rule": "armrest length follows the chair front-back axis; underside normal points downward toward the base ledge along -Z"
+      },
+      "child_anchor": {
+        "region": "underside longitudinal contact strip of each final armrest volume",
+        "position_rule": "for each armrest instance, derive the midpoint of the underside contact strip from the completed armrest geometry",
+        "orientation_rule": "underside contact strip aligns parallel to the parent side ledge and faces downward"
+      },
+      "placement_rule": "align each armrest underside strip anchor to the matching base side-ledge anchor, then use direct contact or a slight downward overlap into the upholstered base ledge so no visible gap remains",
+      "contact_required": true,
+      "shared_anchor_required": true,
+      "shared_anchor_id": "base_armrest_side_ledge_shared_anchor",
+      "alignment_invariant": "world(parent_anchor) == world(child_anchor)",
+      "recompute_rule": "after parameters change, rebuild both the base frame and armrest pair, derive the side ledge and underside strip anchors again from their final surfaces, and realign each armrest instance",
+      "confidence": 0.94
+    },
+    {
+      "id": "base_to_seat_cushion_attachment",
+      "parent_part_id": "boxy_base_frame",
+      "child_part_id": "seat_cushion",
+      "connection_type": "embedded",
+      "parent_anchor": {
+        "region": "central top seat deck or recessed tray of the final base frame between the armrests",
+        "position_rule": "derive the retained center sample of the usable top seat support surface after the base frame is finalized",
+        "orientation_rule": "support surface faces upward along +Z and is centered laterally between the armrest ledges"
+      },
+      "child_anchor": {
+        "region": "underside footprint center of the final seat cushion",
+        "position_rule": "derive the midpoint of the cushion underside contact footprint from the completed cushion geometry",
+        "orientation_rule": "cushion underside faces downward along -Z and remains level"
+      },
+      "placement_rule": "align the cushion underside footprint center to the base seat-deck anchor and seat the cushion onto or slightly into the recessed deck so the underside perimeter contacts the base without visible gaps",
+      "contact_required": true,
+      "shared_anchor_required": true,
+      "shared_anchor_id": "base_seat_deck_shared_anchor",
+      "alignment_invariant": "world(parent_anchor) == world(child_anchor)",
+      "recompute_rule": "after parameters change, rebuild both the base frame and seat cushion, derive the seat-deck and cushion-underside anchors again from their final surfaces, and realign the cushion",
+      "confidence": 0.96
+    },
+    {
+      "id": "base_to_backrest_attachment",
+      "parent_part_id": "boxy_base_frame",
+      "child_part_id": "reclined_backrest",
+      "connection_type": "embedded",
+      "parent_anchor": {
+        "region": "rear upper socket, ledge, or rear top attachment band of the final base frame behind the seat deck",
+        "position_rule": "derive a retained midpoint along the rear upper attachment band of the finalized base frame",
+        "orientation_rule": "attachment band runs laterally across the chair; the backrest rises upward and leans backward toward +Y from this band"
+      },
+      "child_anchor": {
+        "region": "lower edge or lower back base strip of the final reclined backrest",
+        "position_rule": "derive the midpoint of the backrest lower contact edge after the reclined panel geometry is finalized",
+        "orientation_rule": "lower edge runs laterally across the chair; panel face is tilted so the top is displaced toward +Y"
+      },
+      "placement_rule": "align the backrest lower-edge anchor to the base rear attachment-band anchor, then embed the lower edge slightly into the rear frame region while preserving the backward recline so no opening appears at the base of the backrest",
+      "contact_required": true,
+      "shared_anchor_required": true,
+      "shared_anchor_id": "base_backrest_rear_band_shared_anchor",
+      "alignment_invariant": "world(parent_anchor) == world(child_anchor)",
+      "recompute_rule": "after parameters change, rebuild both the base frame and reclined backrest, derive the rear-band and lower-edge anchors again from their final surfaces, and realign the backrest while reapplying its recline",
+      "confidence": 0.92
+    },
+    {
+      "id": "base_to_front_ottoman_attachment",
+      "parent_part_id": "boxy_base_frame",
+      "child_part_id": "front_ottoman",
+      "connection_type": "surface_contact",
+      "parent_anchor": {
+        "region": "front vertical face or front lower edge band of the final base frame below the seat opening",
+        "position_rule": "derive the retained midpoint of the finalized base frame front contact band at the height where the ottoman rear face should meet it",
+        "orientation_rule": "contact face points forward along -Y; ottoman extension continues outward along -Y"
+      },
+      "child_anchor": {
+        "region": "rear vertical contact face of the final ottoman block",
+        "position_rule": "derive the midpoint of the ottoman rear face from the completed ottoman geometry",
+        "orientation_rule": "rear face points backward toward the chair along +Y and is centered laterally on the chair"
+      },
+      "placement_rule": "align the ottoman rear-face anchor to the base front-face anchor, center it laterally, and use flush face contact or a small intentional overlap into the chair front so the separate-looking ottoman still forms a connected front extension with no visible gap",
+      "contact_required": true,
+      "shared_anchor_required": true,
+      "shared_anchor_id": "base_ottoman_front_face_shared_anchor",
+      "alignment_invariant": "world(parent_anchor) == world(child_anchor)",
+      "recompute_rule": "after parameters change, rebuild both the base frame and front ottoman, derive the front-face and rear-face anchors again from their final surfaces, and realign the ottoman extension",
+      "confidence": 0.78
+    }
+  ],
+  "symmetry_and_repetition": [
+    {
+      "part_ids": [
+        "raised_armrest_pair"
+      ],
+      "rule": "paired mirror symmetry across the chair longitudinal vertical center plane; one armrest is placed on each lateral side of the seat area with matching dimensions and mirrored anchors"
+    },
+    {
+      "part_ids": [
+        "seat_cushion",
+        "reclined_backrest",
+        "front_ottoman"
+      ],
+      "rule": "single centered components aligned on the chair centerline; ottoman extends serially forward from the base frame"
+    }
+  ],
+  "global_constraints": [
+    "all non-root components must derive anchors from their own final surfaces and from real final surfaces on the base frame before placement",
+    "the armrests must remain outside the seat cushion with their inner faces bordering the cushion area and their undersides in continuous contact with the base side ledges",
+    "the seat cushion must sit level on or slightly within the base frame seat deck and must not float above the deck",
+    "the backrest lower edge must remain embedded in or directly contacting the rear upper frame while its top leans backward toward +Y",
+    "the rear edge of the seat cushion and the lower front region of the backrest should meet or slightly overlap visually so the seated corner does not show a gap",
+    "the ottoman must remain centered on the chair front and its rear face must touch or slightly overlap the front face of the base frame to satisfy the connected assembly requirement",
+    "upholstered softness, rounded edges, and matching visual treatment are integrated surface features, not separate floating parts"
+  ],
+  "floating_part_risks": [
+    {
+      "part_ids": [
+        "raised_armrest_pair"
+      ],
+      "risk": "mirrored armrests could be placed by fixed lateral offsets and end up hovering above or intersecting incorrectly with the base side ledges after dimensions change",
+      "required_fix": "derive each base side-ledge anchor and each armrest underside strip anchor from final geometry, align the shared anchors, and use direct contact or slight overlap along the ledge"
+    },
+    {
+      "part_ids": [
+        "seat_cushion"
+      ],
+      "risk": "the cushion could appear suspended above the seat deck or leave a perimeter seam if its height or base recess changes",
+      "required_fix": "derive the cushion underside footprint and base seat-deck support surface after rebuild, then seat the cushion onto or slightly into the deck"
+    },
+    {
+      "part_ids": [
+        "reclined_backrest"
+      ],
+      "risk": "the reclined panel could pivot away from the rear frame or leave a visible triangular gap at its lower edge",
+      "required_fix": "use the lower backrest edge as the pivot/contact anchor, embed it into the rear frame band, and recompute the edge contact after recline angle or thickness changes"
+    },
+    {
+      "part_ids": [
+        "front_ottoman"
+      ],
+      "risk": "because the description calls it separate, the ottoman could be generated as a detached block with a gap in front of the chair",
+      "required_fix": "for this connected blueprint, align the ottoman rear face to the chair front face using a shared surface anchor and enforce flush contact or slight overlap"
+    },
+    {
+      "part_ids": [
+        "seat_cushion",
+        "reclined_backrest"
+      ],
+      "risk": "seat and backrest are separate children of the base frame and could show a gap at the seating corner even if each is individually attached to the base",
+      "required_fix": "after both are attached to the base, enforce a visual meeting or slight overlap between the seat rear edge and the lower front face of the backrest without changing their primary parent-child anchors"
+    }
+  ],
+  "uncertainties": [
+    "the phrase separate matching footrest or ottoman could imply a physically detached ottoman with a small gap; this blueprint treats it as a front-abutting connected extension because a connected procedural assembly is requested",
+    "exact chair dimensions, cushion thicknesses, armrest height, and ottoman size are not specified",
+    "the precise backrest recline angle is not specified beyond slightly reclined",
+    "the description does not state whether the armrests are molded continuously into the frame or separately padded; they are represented as a mirrored independent pair for controllable raised side volumes",
+    "no legs, seams, buttons, stitching, or decorative upholstery details are described, so they are not independent parts"
+  ]
+}

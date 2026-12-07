@@ -1,0 +1,19 @@
+{
+  "version": "Alpha2",
+  "date": "2026-11-08",
+  "baseline": "Assignment 3 original-inspector package",
+  "modified": [
+    "demo_assets/ArmChair_seed0/ArmChair_seed0.py",
+    "visual_validation/algorithm/blender_live_export.py",
+    "visual_validation/algorithm/model_playground.py",
+    "visual_validation/frontend/model_playground.html"
+  ],
+  "added": [
+    "visual_validation/frontend/alpha.html",
+    "visual_validation/frontend/alpha.js",
+    "start.py",
+    "REVIEWER_GUIDE.md",
+    "asset-adaptation.diff"
+  ],
+  "scope": "Original generated asset adapted for width and fault controls; new authored-surface checks are not the full research validator."
+}
